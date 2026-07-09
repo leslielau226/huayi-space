@@ -1,0 +1,124 @@
+{
+  "id": "project001",
+  "title": "Zhongyuan Shengshi Chengjingyuan 8-3201",
+  "titleCn": "中原盛世城璟苑 8-3201",
+  "location": "China",
+  "year": "2026",
+  "style": "Contemporary Quiet Luxury",
+  "area": "",
+  "sourcePdf": "source.pdf",
+  "heroImage": "images/gallery/zhongyuan-8-3201-05-p03.jpg",
+  "materials": [
+    "dark wood veneer",
+    "light stone tile",
+    "black marble",
+    "smoked glass",
+    "brushed metal",
+    "leather",
+    "sheer fabric"
+  ],
+  "colors": {
+    "primary": ["#151311", "#2A2723", "#F3F0EA"],
+    "secondary": ["#8B8175", "#C7B8A2", "#4E5C4A"],
+    "accent": ["#7E1F25", "#B08A62", "#D8C7A6"]
+  },
+  "keywords": [
+    "Quiet Luxury",
+    "Warm Minimalism",
+    "Natural Light",
+    "Stone Texture",
+    "Dark Wood",
+    "Material Contrast",
+    "Open Living",
+    "Cinematic Home"
+  ],
+  "spaces": {
+    "Living Room": [
+      "images/gallery/zhongyuan-8-3201-01-p01.jpg",
+      "images/gallery/zhongyuan-8-3201-02-p01.jpg",
+      "images/gallery/zhongyuan-8-3201-05-p03.jpg",
+      "images/gallery/zhongyuan-8-3201-06-p03.jpg"
+    ],
+    "Dining Room": [
+      "images/gallery/zhongyuan-8-3201-08-p04.jpg",
+      "images/gallery/zhongyuan-8-3201-09-p05.jpg",
+      "images/gallery/zhongyuan-8-3201-10-p05.jpg"
+    ],
+    "Kitchen": [
+      "images/gallery/zhongyuan-8-3201-07-p04.jpg",
+      "images/gallery/zhongyuan-8-3201-08-p04.jpg"
+    ],
+    "Bedroom": [
+      "images/gallery/zhongyuan-8-3201-11-p06.jpg",
+      "images/gallery/zhongyuan-8-3201-12-p06.jpg",
+      "images/gallery/zhongyuan-8-3201-13-p07.jpg",
+      "images/gallery/zhongyuan-8-3201-14-p07.jpg",
+      "images/gallery/zhongyuan-8-3201-17-p09.jpg",
+      "images/gallery/zhongyuan-8-3201-18-p09.jpg",
+      "images/gallery/zhongyuan-8-3201-21-p11.jpg",
+      "images/gallery/zhongyuan-8-3201-22-p11.jpg",
+      "images/gallery/zhongyuan-8-3201-23-p12.jpg"
+    ],
+    "Bathroom": [
+      "images/gallery/zhongyuan-8-3201-24-p12.jpg",
+      "images/gallery/zhongyuan-8-3201-25-p13.jpg",
+      "images/gallery/zhongyuan-8-3201-26-p13.jpg"
+    ],
+    "Study": [
+      "images/gallery/zhongyuan-8-3201-15-p08.jpg",
+      "images/gallery/zhongyuan-8-3201-16-p08.jpg"
+    ],
+    "Detail Shot": [
+      "images/gallery/zhongyuan-8-3201-19-p10.jpg",
+      "images/gallery/zhongyuan-8-3201-20-p10.jpg"
+    ]
+  },
+  "gallery": [
+    "images/gallery/zhongyuan-8-3201-01-p01.jpg",
+    "images/gallery/zhongyuan-8-3201-02-p01.jpg",
+    "images/gallery/zhongyuan-8-3201-03-p02.jpg",
+    "images/gallery/zhongyuan-8-3201-04-p02.jpg",
+    "images/gallery/zhongyuan-8-3201-05-p03.jpg",
+    "images/gallery/zhongyuan-8-3201-06-p03.jpg",
+    "images/gallery/zhongyuan-8-3201-07-p04.jpg",
+    "images/gallery/zhongyuan-8-3201-08-p04.jpg",
+    "images/gallery/zhongyuan-8-3201-09-p05.jpg",
+    "images/gallery/zhongyuan-8-3201-10-p05.jpg",
+    "images/gallery/zhongyuan-8-3201-11-p06.jpg",
+    "images/gallery/zhongyuan-8-3201-12-p06.jpg",
+    "images/gallery/zhongyuan-8-3201-13-p07.jpg",
+    "images/gallery/zhongyuan-8-3201-14-p07.jpg",
+    "images/gallery/zhongyuan-8-3201-15-p08.jpg",
+    "images/gallery/zhongyuan-8-3201-16-p08.jpg",
+    "images/gallery/zhongyuan-8-3201-17-p09.jpg",
+    "images/gallery/zhongyuan-8-3201-18-p09.jpg",
+    "images/gallery/zhongyuan-8-3201-19-p10.jpg",
+    "images/gallery/zhongyuan-8-3201-20-p10.jpg",
+    "images/gallery/zhongyuan-8-3201-21-p11.jpg",
+    "images/gallery/zhongyuan-8-3201-22-p11.jpg",
+    "images/gallery/zhongyuan-8-3201-23-p12.jpg",
+    "images/gallery/zhongyuan-8-3201-24-p12.jpg",
+    "images/gallery/zhongyuan-8-3201-25-p13.jpg",
+    "images/gallery/zhongyuan-8-3201-26-p13.jpg"
+  ],
+  "featuredThemes": [
+    {
+      "key": "light-and-space",
+      "label": "01 / LIGHT AND SPACE",
+      "labelCn": "光与空间",
+      "image": "images/gallery/zhongyuan-8-3201-05-p03.jpg"
+    },
+    {
+      "key": "material-story",
+      "label": "02 / MATERIAL STORY",
+      "labelCn": "材质故事",
+      "image": "images/gallery/zhongyuan-8-3201-19-p10.jpg"
+    },
+    {
+      "key": "life-scene",
+      "label": "03 / LIFE SCENE",
+      "labelCn": "生活场景",
+      "image": "images/gallery/zhongyuan-8-3201-06-p03.jpg"
+    }
+  ]
+}

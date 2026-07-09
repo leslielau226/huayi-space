@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.npm-cache/
+.chrome-profile*/
+.edge-profile/
+*.log
+.DS_Store

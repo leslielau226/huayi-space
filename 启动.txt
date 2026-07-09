@@ -1,0 +1,2 @@
+cd C:\Users\Administrator\Documents\Codex\2026-07-08\files-mentioned-by-the-user-8\huayi-space
+npm.cmd run dev -- --port 5173
